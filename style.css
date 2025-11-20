@@ -139,3 +139,50 @@ main {
     background-color: #a32d2d;
     transform: translateY(0);
 }
+
+
+/* Estilo da Legenda */
+.info.legend {
+    background-color: #2e353f; /* Fundo escuro */
+    color: #c9d1d9;            /* Texto claro */
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    line-height: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.info.legend i {
+    width: 18px;
+    height: 18px;
+    float: left;
+    margin-right: 8px;
+    opacity: 0.9;
+    border-radius: 50%; /* Bolinha redonda */
+}
+
+/* Cores das bolinhas da legenda */
+.legend-icon-alto { background: #ca4a4a; }   /* Vermelho */
+.legend-icon-medio { background: #cbce43; }  /* Amarelo */
+.legend-icon-baixo { background: #2d84c8; }   /* Azul */
+
+
+/* Estilo do Botão de GPS (Onde Estou) */
+.leaflet-control-gps {
+    background-color: #2e353f;
+    width: 34px;
+    height: 34px;
+    border-radius: 4px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.65);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: #ffffff;
+    border: 2px solid rgba(0,0,0,0.2);
+}
+
+.leaflet-control-gps:hover {
+    background-color: #3b434f;
+}
